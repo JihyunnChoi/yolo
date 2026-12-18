@@ -1,0 +1,4 @@
+.venv/
+.venv39_backup/
+runs/
+yolo26n.pt
